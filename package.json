@@ -4,9 +4,9 @@
   "description": "Backend-first marketplace API for Ethiopian handcraft commerce.",
   "main": "src/server.js",
   "scripts": {
-    "dev": "nodemon src/server.js",
+    "dev": "node init && nodemon src/server.js",
     "test": "jest --runInBand",
-    "start": "node src/server.js",
+    "start": "node init && node src/server.js",
     "check:syntax": "node scripts/check-syntax.js",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
@@ -45,8 +45,7 @@
     "redis": "^4.7.0",
     "slugify": "^1.6.6",
     "xss": "^1.0.15",
-    "zod": "^3.24.2"
-    ,
+    "zod": "^3.24.2",
     "puppeteer": "^21.3.8"
   },
   "devDependencies": {
